@@ -1,5 +1,5 @@
-! Version:    最后同步时间: 2026-12-04 01:15:05
-! Total count: 13476
+! Version:    最后同步时间: 2026-12-05 01:15:05
+! Total count: 13480
 # ŽËčæÔòČ»¶šÊ±žüĐÂ
 # This rule does not regularly updated
 # This rules ad blocking, ad blocking only
@@ -10,7 +10,10 @@
 # ŚśŐßŁșșŁžç
 # È«ÓÉșŁžçŚÔŒșÖÆŚś
 #
-
+||sm70.cc^
+||tw35.cc^
+||pymq8uew.nxudxjlgxep.love2077.com^
+||xt36w8zsoivz5.love2077.com^
 ||ew5410.r415xwt.com^
 ||7a60ebb0.8dyhqgp6.vip.cname.byteshieldcdn.com^
 ||bd3c9384.2v0ujdyh.vip.cname.byteshieldcdn.com^
