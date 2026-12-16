@@ -1,5 +1,5 @@
-! Version:    最后同步时间: 2026-12-16 19:54:10
-! Total count: 7315
+! Version:    最后同步时间: 2026-12-17 01:15:04
+! Total count: 7332
 # 此规则不定时更新
 # This rule does not regularly updated
 # This rules ad blocking, ad blocking only
@@ -12,9 +12,25 @@
 #
 
 
-
+||www.3uvbqa.vip^
+||3uvbqa.vip^
+||fufas2356.com^
+||dvneg1400.com^
+||239uhi.us4yfshwvacd.com^
+||mdp-appconf-cn.heytapdownload.com^
+||apd-vodp2plogin.teg.tencent-cloud.net^
+||logsdata.cxkfwn.com^
+||cqc-download.ftn.qq.com^
+||njc-download.ftn.qq.com^
+||sh.preview.ftn.qq.com^
+||apd-vodp2pnat.teg.tencent-cloud.net^
+||apd-pcdnvodstat.teg.tencent-cloud.net^
+||pgdt.gtimg.cn^
+||log.tbs.qq.com^
+||tianquan.gtimg.cn^
+||images.qqshow.gtimg.com^
+||www.aikyra.top^
 ||p3.ssl.qhimgs1.com^
-@@||wzzqlm.erbaiwulaoge.com^
 ||x90391.cc^
 ||17f769980.cc.fastliii.com^
 ||cdn-577-cdn-577-a01-ss.fastliii.com^

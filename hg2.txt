@@ -1,10 +1,11 @@
-! Version:    最后同步时间: 2026-12-16 19:54:10
-! Total count: 328
+! Version:    最后同步时间: 2026-12-17 01:15:04
+! Total count: 329
 #放行单
 #只适合海哥规则
 
 
-
+@@||static-res.qq.com^
+#↑qq其他图标
 @@||maponline1.bdimg.com^
 @@||maponline2.bdimg.com^
 @@||maponline0.bdimg.com^
