@@ -1,17 +1,185 @@
-! Version:    最后同步时间: 2026-12-17 01:15:04
-! Total count: 7332
-# 此规则不定时更新
+! Version:    最后同步时间: 2026-12-18 01:15:05
+! Total count: 7498
+# ŽËčæÔòČ»¶šÊ±žüĐÂ
 # This rule does not regularly updated
 # This rules ad blocking, ad blocking only
-# 规则链接地址
+# čæÔòÁŽœÓ”ŰÖ·
 # Rules link address
 #
 # QQ   630814741
-# 作者：海哥
-# 全由海哥自己制作
+# ŚśŐßŁșșŁžç
+# È«ÓÉșŁžçŚÔŒșÖÆŚś
 #
 
 
+||1888.cc^
+||9p3456.com^
+||euey.mwehd19.cn^
+||mfsp.event84.cn.bcaea61f.cdnhwcaoc115.cn^
+||hcdnw101.sme.foreignv6.cdnhwcaoc115.cn^
+||627bmrxk.uzalcz.cn^
+||t9ndr8fq.uzalcz.cn^
+||zenzdgkh.orionedg.com^
+||d3jlv7oqlje57j.cloudfront.net^
+||d3ne6v9m0959v9.cloudfront.net^
+||agav4.landp5wz9k.com^
+||aff216e5c0cbb0aaf.awsglobalaccelerator.com^
+||aga.landp5wz9k.com^
+||1723818165131287297.zga.globalconnetct.com^ortant
+||all.ujfzfi.ramwojlfe.cn.w.kunluncan.com^
+||hbzy-1217-down-ws.d-d2.cn.gccdn.net^
+||dbmj.shbbyyn.cn.gccdn.net^
+||cguyhmgc.orionedg.com^
+||ilnkcusm.orionedg.com^
+||swp8vjnq.ofq7to.top.fastliii.com^
+||cdn-264-cdn-264-a23-ws.fastliii.com^
+||jkou8686wbbxz.kuaimouhj.com.a1.inittt.com^
+||*.top.cname.byteshieldcdn.com^
+||p2pnvsgr.m6h33pvs.top.wcdnga.com^
+||d1855baf.23ucpqrw.top.cname.byteshieldcdn.com^
+||7944qjdj.l4h1merq.top.wcdnga.com^
+||*.top.fastliii.com^
+||cdn-577-cdn-577-a04-ss.fastliii.com^
+||3z1rvaji.cn.cdnnice2.com^
+||3y97vkehue63.mxasghv6dgvb.01aqr8.com.eo.dnse5.com^
+||bing.vip.ddos567.net^
+||cb5304.scdn.91fangyu.com^
+||a39z5vmkif.fign0us7.top.wcdnga.com^
+||d3pn4ysfhd432s.cloudfront.net^
+||bing.vip.ddos58.com^
+||longxia.buyusdt.me^
+||k018.buyusdt.me^
+||k01803.brwwww.com^
+||d26sctq0n0h4er.cloudfront.net^
+||001464.vip.fastliii.com^
+||cdn-577-cdn-577-a05-as.fastliii.com^
+||euey.mwehd19.cn.w.kunluncan.com^
+||jvtfmwc7.mgcdn-new.com^
+||c8zxgyhp.mgcdn-new.com^
+||261686.vip.fastliii.com^
+||accelerator-cname-qpkkzrghnqrtzj2x2vnrdk.c.vegalb.com^
+||veen-auto-127340-01778827800.s.vegalb.com^
+||cdn-264-cdn-264-a18-ws.fastliii.com^
+||9ada04rr.pg5rhod9.top.wcdnga.com^
+||wxoh63wx.bxz9xuq7.com.bplslb.com^
+||all.a6.*.com.a1.initmm.com^
+||all.*.awytwy.com.a1.initpp.com^
+||all.a6.awytwy.com.a1.initpp.com^
+||all.a5.lxxost.com.a1.*.com^
+||all.a5.*.com^
+||rnqdewcqbdpgfmcjbxgohemxnkoxiyvg.xueyouyuan.com.w.kunlunaq.com^
+||65w1.vip.fastliii.com^
+||cdn-577-cdn-577-a04-as.fastliii.com^
+||00baby2.nvwddm.com^
+||wlsj.esbpftu.cn^
+||xcwdpfclj9.lunamon.net^
+||wsall.lunamon.net.wcdnga.com^
+||all.esbpftu.cn.w.cdngslb.com^
+||4b1awjaw.bxz9xuq7.com^
+||static.truewatch.com^
+||d1jnfer5w4ramu.cloudfront.net^
+||ap2-openway.truewatch.com^
+||y9l7jt-3036-ppp.oss-accelerate.aliyuncs.com^
+||365jiasusu4.wxytjx8.com^
+||65w1.vip^
+||656wep06.sunriseyny.com^
+||rnqdewcqbdpgfmcjbxgohemxnkoxiyvg.xueyouyuan.com^
+||wwfehxmh-vjeknduesa.cn-qingdao.fcapp.run^
+||65w0.vip^
+||656wep05.sunriseyny.com^
+||656wep04.sunriseyny.com^
+||5nvykj-3531-ppp.oss-accelerate.aliyuncs.com^
+||65v999.vip^
+||65v555.vip^
+||ocvo6ko83q.cweus7.top^
+||ousdjz1w.a6.awytwy.com^
+||19tyosmb.a6.lxxost.com^
+||qkxqlbr.xdvyub.com^
+||op.aabbb.app^
+||9ada04rr.pg5rhod9.top^
+||lkjuxccz.a6.awytwy.com^
+||888jjjsss3.hznq888.com^
+||261614.vip^
+||88dating1.ywlhmm.com^
+||261686.vip^
+||8x0i093953-a9eff4cta2f4eugx.a02.azurefd.net^
+||mbnbser.ruzqenta.com^
+||gxoj436546-d5cafme5d6hfgwf6.a02.azurefd.net^
+||261647.vip^
+||da6f5d7c00443b6b1d633.mmcdn-dns2026.com^
+||0knlc.xivgxulxgmpsfhwk.com^
+||47jisu13.yslxhjsf.com^
+||ygd0c52x8.lunamon.net^
+||457.c45731674.vip^
+||001464.vip^
+||sjt517.g72w23s.com^
+||qhhucmhg.t9h28wv.com^
+||mh5gf7y7oqjbc3t.lunamon.net^
+||dax472.tpntp.icu^
+||hlmqc.3jxjzf8a.top^
+||gdsp.zvbmmz.cn^
+||a39z5vmkif.fign0us7.top^
+||xzoa02dp4.a5.awytwy.com^
+||77cdf8.g3aqmq54.cyou^
+||1217cpa042.ibrzxvwr.cn^
+||_*_https.*^
+||yd.w4bwtovmd6l6.com^
+||cb5304.scdn.91fangyu.com^
+||cjo3p94zlh6gxi17l9noq3el.mxasghv6dgvb.01aqr8.com^
+||nncihsinydguis.chsdiuwe8.tt8enbdf.top^
+||w3rd3rkvphedtcvv8hvyw4blk.mxasghv6dgvb.01aqr8.com^
+||nel.teo-rum.com^
+||3xvqmtf487v8.yscnjhgbjus2rf.ca41uq.com.eo.dnse5.com^
+||qsz8765q6fp98y7btnbc.mxasghv6dgvb.01aqr8.com^
+||tanc6pwhtmjl9u2u8tki.mxasghv6dgvb.01aqr8.com^
+||z0z7d2laru7iv94chc53gv1a.mxasghv6dgvb.01aqr8.com^
+||04jdnl4tvvcq3cjmv.mxasghv6dgvb.01aqr8.com^
+||82uqd57enwrl6drr2cmt4cu.mxasghv6dgvb.01aqr8.com^
+||jt35ukdggnak8ennyacaxvyi0.mxasghv6dgvb.01aqr8.com^
+||6pambqfds8eqdsn.mxasghv6dgvb.01aqr8.com^
+||end4al06yyypdi.yscnjhgbjus2rf.ca41uq.com^
+||25nhgby.ggpqg.cn^
+||77cdf8.kg43dip8.cyou^
+||bh131em0.slsddw.com^
+||ya3tf1b5.iiwvxy77.top^
+||nh4n2u1w5.23ucpqrw.top^
+||rxqp036x6.1ysdqdgs.top^
+||pg8cxfckc.xs1i4zuf.top^
+||tmnbirm5t.a5.dekthw.com^
+||p2pnvsgr.m6h33pvs.top^
+||5846.b17820398.vip^
+||jkou8686wbbxz.kuaimouhj.com^
+||999jiasuu2.zysrk.com^
+||ltjlfr3t8nv.lunamon.net^
+||0dz7nstl.scjes.com^
+||pmku0e4uwf.mbse2v3w.top^
+||q07nmtakz.8z90yl.top^
+||swp8vjnq.ofq7to.top^
+||d19kwh5boyptca.cloudfront.net^
+||dbmj.shbbyyn.cn^
+||lgyxd.aqmcrve.cn^
+||yyyxtj15.gelanshouhou.cn^
+||m-node-97294.wl4ou.com^
+||dh.mevlrjkzzzqgloksmrnlngksry.com^
+||hbzy-1215-ldy-ws.xfnnuw.cn^
+||hbzy-1217-down-ws.d-d2.cn^
+||7ab53178.ujfzfi.ramwojlfe.cn^
+||924.zrximis.com^
+||jsuya.bzcdao.cn^
+||api-server.bzcdao.cn^
+||1215img01.jtrddsa.cyou^
+||du7zlh1r79lkn.cloudfront.net^
+||d1l70ol0p50urj.cloudfront.net^
+||srv-hub.jovnexalora.fans^
+||ex.tmthghdgnacwtiqrnmrwhjfqbv.com^
+||www77.ynnsi.com^
+||www41.8nuwy.com^
+||www52.302qi.com^
+||apiv4.landp5wz9k.com^
+||ipich.landp5wz9k.com^
+||db6jze.com^
+||mmeeh.ifxgsv.com^
+||mfsp.event84.cn^
 ||www.3uvbqa.vip^
 ||3uvbqa.vip^
 ||fufas2356.com^
@@ -2642,7 +2810,6 @@
 ||dt.huifengxinxi.com^
 ||du-feige.iqiyi.com^
 ||dual.s-part-0021.t-0009.fb-t-msedge.net^
-||dualstack.com.imgix.map.fastly.net^
 ||duba.net^
 ||duodunj.com^
 ||duxiaomanfintech.com^
@@ -4245,7 +4412,6 @@
 ||log3-normal-lq.toutiaoapi.com^
 ||log3.4399data.com^
 ||log3.524399game.com^
-||log5-applog-lf.fqnovel.com^
 ||logan.sankuai.com^
 ||logb.moji.com^
 ||logbak.hicloud.com^
