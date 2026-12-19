@@ -1,5 +1,5 @@
-! Version:    最后同步时间: 2026-12-19 01:15:04
-! Total count: 7498
+! Version:    最后同步时间: 2026-12-20 01:15:05
+! Total count: 7534
 # ŽËčæÔòČ»¶šÊ±žüĐÂ
 # This rule does not regularly updated
 # This rules ad blocking, ad blocking only
@@ -12,6 +12,43 @@
 #
 
 
+
+||cjblvagkxb.375616.coupons^
+||xfxf.6apzfdx.com^
+||xy777.anvnjmc.com^
+||gyyd.qyv3d.com^
+||kft.zd6tp.com^
+||ycn8geqp.n.cdnrn.com^
+||ftpk.zd6tp.com^
+||www.qyv3d.com^
+||tiaozttmbqopirwb-7d0f2ebc80a120fc.elb.ap-northeast-1.amazonaws.com^
+||file.tripcdn.com^
+||ffyd.vbp8u.com^
+||xrum.io^
+||gyyd.c3856.com^
+||vusw010.vip^
+||1kge2fg8t11tx75whkaobum3wum.lasuica2shvdc.czkewo.com^
+||kvceg.com^
+||jms-static.wieuc.com^
+||riji006.com^
+||wnab6guxgtkaw40bh48ikx8.rewsewwscdn.gt0431.com^
+||gyyd.ysp97.com^
+||gyyd.bequd.com^
+||gyyd.q3sk8.com^
+||tghjkl.htsc.xn--jc2a749bpa.com^
+||1218cpa10.h3o098.top^
+||tj9.o4r7xeo.top^
+||181767evnh.svexagl.com^
+||aks-prod-japaneast.access-point.cloudmessaging.edge.microsoft.com^
+||1a062.zqbink.cn^
+||all.zqbink.cn.purr-cat.com^
+||wydj-static.wieuc.com^
+||nsm-api.wieuc.com^
+||api.autorefresh.io^
+||gyyd.f2cve.com^
+||181766evnh.svexagl.com^
+||www.deagunf.com^
+||knmzdcmrjz.375758.coupons^
 ||1888.cc^
 ||9p3456.com^
 ||euey.mwehd19.cn^
@@ -25,7 +62,7 @@
 ||agav4.landp5wz9k.com^
 ||aff216e5c0cbb0aaf.awsglobalaccelerator.com^
 ||aga.landp5wz9k.com^
-||1723818165131287297.zga.globalconnetct.com^ortant
+||1723818165131287297.zga.globalconnetct.com^
 ||all.ujfzfi.ramwojlfe.cn.w.kunluncan.com^
 ||hbzy-1217-down-ws.d-d2.cn.gccdn.net^
 ||dbmj.shbbyyn.cn.gccdn.net^
