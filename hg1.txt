@@ -1,5 +1,5 @@
-! Version:    最后同步时间: 2026-12-20 01:15:05
-! Total count: 7534
+! Version:    最后同步时间: 2026-12-21 01:15:04
+! Total count: 7544
 # ŽËčæÔòČ»¶šÊ±žüĐÂ
 # This rule does not regularly updated
 # This rules ad blocking, ad blocking only
@@ -11,8 +11,16 @@
 # È«ÓÉșŁžçŚÔŒșÖÆŚś
 #
 
-
-
+||api2.njjzywl.com^
+||api1.amghawn.com^
+||v.mangguojy.com^
+||v.mangguojy.com.w.kunlunaq.com^
+||ld.tyzjstzx.cn^
+||a48162d8.tyzjstzx.cn.cdn.dnsv1.com^
+||ifxw4vpi.slt.sched.tdnsv8.com^
+||csax.helan.ltd^
+||csax.helan.ltd.slowdark.com^
+||csax.helan.ltd.gccdn.net^
 ||cjblvagkxb.375616.coupons^
 ||xfxf.6apzfdx.com^
 ||xy777.anvnjmc.com^
