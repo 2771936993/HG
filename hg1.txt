@@ -1,5 +1,5 @@
-! Version:    最后同步时间: 2026-12-30 01:15:05
-! Total count: 7543
+! Version:    最后同步时间: 2026-12-31 01:15:04
+! Total count: 7545
 # ŽËčæÔòČ»¶šÊ±žüĐÂ
 # This rule does not regularly updated
 # This rules ad blocking, ad blocking only
@@ -12,7 +12,8 @@
 #
 
 
-
+||www.ypdotoy2356.vip^
+||dsdgde.wq1mazcq2lrlhzwx.com^
 ||p5-ad.adkwai.com^
 ||appcfg.v.qq.com^
 ||sz.preview.ftn.qq.com^
