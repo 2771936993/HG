@@ -1,5 +1,5 @@
-! Version:    最后同步时间: 2027-01-01 01:15:05
-! Total count: 7545
+! Version:    最后同步时间: 2027-01-02 01:15:05
+! Total count: 7554
 # ŽËčæÔòČ»¶šÊ±žüĐÂ
 # This rule does not regularly updated
 # This rules ad blocking, ad blocking only
@@ -12,6 +12,18 @@
 #
 
 
+||www.mamqywt2356.vip^
+||3de.wq1mazcq2lrlhzwx.com^
+||ijiko1400.com^
+||ndjsllf2.vz835gngvwwby2eo.com^
+||static22cdn.tc87.top^
+||www.yhctqnk1400.vip^
+||mnzkaiuauigyerht.khebnt.cn^
+||www.tbq4fy.vip^
+||www.tbq4fy.vip.fastliii.com^
+||cdn-260-cdn-260-b34-ws.fastliii.com^
+||www.kmao5.cc^
+||www.shibovip95.com^
 ||www.ypdotoy2356.vip^
 ||dsdgde.wq1mazcq2lrlhzwx.com^
 ||p5-ad.adkwai.com^
@@ -94,7 +106,6 @@
 ||3z1rvaji.cn.cdnnice2.com^
 ||3y97vkehue63.mxasghv6dgvb.01aqr8.com.eo.dnse5.com^
 ||bing.vip.ddos567.net^
-||cb5304.scdn.91fangyu.com^
 ||a39z5vmkif.fign0us7.top.wcdnga.com^
 ||d3pn4ysfhd432s.cloudfront.net^
 ||bing.vip.ddos58.com^
@@ -269,7 +280,6 @@
 ||a.8iz3.com.wcdnga.com^
 ||ylwlasflslalsd50.cehmr.com^
 ||ylwlasflslalsd50.cehmr.com.019ecedc.cdnhwcvix16.com^
-||hcdnw101.sme.foreign.cdnhwcaoc115.cn^
 ||xjkf7.esszqw.com^
 ||xjkf7.esszqw.com.w.cdngslb.com^
 ||hb456016.cc^
@@ -329,7 +339,6 @@
 ||ke5qjayz.nxudxjlgxep.love2077.com^
 ||z67n.com^
 ||z66c.com^
-||zlks6.vip^
 ||ztwykw36.com^
 ||71e46b88.nuvexcdn.com^
 ||b96m.com^
